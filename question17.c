@@ -2,9 +2,8 @@
 
 struct Student {
 	char name[40];
-	char year[20];
-	int id;
-	float gpa;
+	int roll;
+	float marks;
 };
 
 int main() {
@@ -15,20 +14,19 @@ int main() {
 	for(i = 0; i < 5; i++) {
 		printf("Enter the name of student %d (40 max): ", i + 1);
 		scanf(" %40[^\n]", p[i].name);
-		printf("Enter the year of student: ");
-		scanf(" %20[^\n]", p[i].year);
-		printf("Enter the student's id number: ");
-		scanf("%d", &p[i].id);
-		printf("Enter the student's gpa: ");
-		scanf("%f", &p[i].gpa);
+		printf("Enter the student's roll: ");
+		scanf("%d", &p[i].roll);
+		printf("Enter the student's marks: ");
+		scanf("%f", &p[i].marks);
 	}
+
+	printf("\n");
 
 	for(i = 0; i < 5; i++) {
 		printf("Student %d: ", i + 1);
 		printf("Name - %s, ", p[i].name);
-		printf("Year - %s, ", p[i].year);
-		printf("ID - %d, ", p[i].id);
-		printf("GPA - %.2f.\n", p[i].gpa);
+		printf("Roll - %d, ", p[i].roll);
+		printf("Marks - %.2f.\n", p[i].marks);
 	}
 	return 0;
 }
